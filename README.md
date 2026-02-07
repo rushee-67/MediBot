@@ -101,6 +101,12 @@ Using Conda:
 conda create -n medibot python=3.10
 conda activate medibot
 ```
+OR using venv:
+
+```bash
+python -m venv venv
+source venv/bin/activate
+```
 
 ### 3️⃣ Install Dependencies
 
@@ -110,10 +116,13 @@ pip install -r requirements.txt
 
 ### 4️⃣ Configure Environment Variables
 
-Create .env file:
+Create a `.env` file in the root directory:
+
+```env
 GOOGLE_API_KEY=your_gemini_api_key
 PINECONE_API_KEY=your_pinecone_api_key
 PINECONE_REGION=us-east-1
+```
 
 ### 5️⃣ Build Vector Database
 
