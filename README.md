@@ -33,32 +33,36 @@ This project combines Large Language Models (LLMs), vector databases, and docume
 
 ---
 
-## 📂 Project Structure
+## 📁 Project Structure
 
+```text
 Rag_medical_chatbot/
 │
-├── app.py # Main Flask application
-├── store_index.py # PDF ingestion & Pinecone indexing
-├── setup.py # Project packaging configuration
-├── requirements.txt # Project dependencies
-├── README.md # Documentation
+├── app.py                 # Main Flask application
+├── store_index.py         # PDF ingestion & Pinecone indexing
+├── setup.py               # Project packaging configuration
+├── requirements.txt       # Project dependencies
+├── README.md              # Documentation
 │
 ├── src/
-│ ├── init.py
-│ └── helper.py # PDF loading & embeddings
+│   ├── __init__.py
+│   ├── helper.py          # PDF loading & embeddings
+│   └── prompt.py
 │
-├── data/ # Medical PDF files
-│ └── Medical_book.pdf
+├── data/
+│   └── Medical_book.pdf   # Medical reference PDF
 │
-├── templates/ # HTML templates
-│ └── index.html
+├── templates/
+│   └── index.html         # HTML template
 │
-├── static/ # CSS & JavaScript
-│ ├── css/
-│ └── js/
+├── static/
+│   ├── css/
+│   └── js/
 │
-├── .env.example # Environment template
-└──.gitignore
+├── .env.example           # Environment template
+└── .gitignore
+```
+
 
 
 ---
